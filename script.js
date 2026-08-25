@@ -4,10 +4,6 @@ const inputQuantidade = document.getElementById("quantidade")
 const inputDinheiro = document.getElementById("dinheiro")
 const ParagrafoResultado = document.getElementById("resultado")
 
-const preco = Number(inputPreco)
-const quantidade = Number(inputQuantidade)
-const dinheiro = Number(inputDinheiro)
-
 
 button.addEventListener("click", calcularTroco)
 
@@ -27,6 +23,10 @@ function calcularTroco() {
         alert("Digite um valor válido.")
         return
     }
+
+    const preco = Number(inputPreco.value)
+    const quantidade = Number(inputQuantidade.value)
+    const dinheiro = Number(inputDinheiro.value)
 
     const totalCompra = preco * quantidade
 
